@@ -1,18 +1,25 @@
 #!/usr/bin/env python3
 """Bitcoin closing price on 7 December 2026 — make.fun entry.
 
-Prints exactly two lines: the price call and one sentence of reasoning.
-Deterministic, standard library only; no network, no randomness.
+One exact price call plus one sentence of reasoning. Deterministic,
+standard library only, no network access, no randomness.
 """
 
-PRICE = "$43,700"
+import os
 
-REASON = "After $3.91B in liquidations flushed leveraged longs, the $40,832 low holds and a bounce off an oversold daily RSI of 11.4 carries Bitcoin to a $43,700 close, still under the $45,500 December 4 close while Monday ETF outflows extend December 3's $715.6M of selling."
+ENTRY_LINES = [
+    "$46,600",
+    "After $3.91B in liquidations flushed leveraged longs off an oversold daily RSI of 11.4, Bitcoin reclaimed the $45,500 December 4 close from the $40,832 low and the bounce extends into Monday for a $46,600 close, just above the $46,063 live price.",
+]
 
 
 def main():
-    print(PRICE)
-    print(REASON)
+    for line in ENTRY_LINES:
+        print(line)
+    output_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
+    os.makedirs(output_dir, exist_ok=True)
+    with open(os.path.join(output_dir, "entry.txt"), "w", encoding="utf-8") as f:
+        f.write("\n".join(ENTRY_LINES) + "\n")
 
 
 if __name__ == "__main__":

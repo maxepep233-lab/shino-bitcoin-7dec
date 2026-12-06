@@ -8,11 +8,11 @@ A make.fun entry: one exact Bitcoin price call and one sentence of reasoning.
 
 ## The call
 
-**$43,700** — the Binance BTC/USDT daily close on 7 December 2026.
+**$46,600** — the Binance BTC/USDT daily close on 7 December 2026.
 
 ## Why this number
 
-Bitcoin went into the weekend in free fall. On 5 December it printed $43,283.44 on Binance, down 11.46% in a day from a $48,980 high, after sweeping a low of $40,832.87. The daily RSI(14) is 11.4 — deeply oversold — which forces a bounce, but the MACD histogram sits at -1,107 and the daily ATR is $3,887.64, so the move stays ragged rather than a straight recovery. The bounce meets resistance at the $45,500 close of 4 December (itself a sharp drop from $52,853.16 on 3 December), and Monday's session brings more ETF selling on top of the -$715.6M outflow on 3 December and -$535.7M on 4 December. With the Fear & Greed index at 9 (Extreme Fear) and $3.91B of liquidations in 24 hours already flushing leveraged longs, the $40,832 low holds, the oversold bounce lifts the price, and the selling caps it — the close lands at $43,700.
+Bitcoin bounced hard into the end of the weekend. After sweeping a low of $40,832 on 5 December, the price reclaimed the $45,500 close of 4 December and kept climbing: hourly closes rose from $43,629 at 06:00 UTC to $46,494 at 12:00 UTC, with a 24-hour high of $47,314.31. The daily RSI(14) hit 11.4 — deeply oversold — and $3.91B of liquidations in 24 hours flushed leveraged longs, so the bounce has fuel. The live price is $46,063.29, up 9.895% in 24 hours, and the rally extends into Monday's session for a $46,600 close, just above the live price.
 
 ## How to run
 
